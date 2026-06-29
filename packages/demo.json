@@ -1,0 +1,29 @@
+{
+  "id": "demo",
+  "title": "Đề Demo",
+  "description": "Ngân hàng câu hỏi demo",
+  "questions": [
+    {
+      "id": 1,
+      "question": "1 + 1 bằng bao nhiêu?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [1]
+    },
+    {
+      "id": 2,
+      "question": "Thủ đô Việt Nam?",
+      "choices": [
+        "Huế",
+        "Hà Nội",
+        "Đà Nẵng",
+        "HCM"
+      ],
+      "answer": [1]
+    }
+  ]
+}
