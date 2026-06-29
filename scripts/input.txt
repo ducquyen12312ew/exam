@@ -1,0 +1,771 @@
+================ CÂU HỎI ================
+
+Câu 1: Yếu tố nào sau đây không phải là thành phần cơ bản của hệ thống IoT?
+A. Bộ định danh
+B. Cảm biến
+C. Trình duyệt web
+D. Kết nối Internet
+Câu 2: Khái niệm "Internet of Things" lần đầu tiên được đưa ra vào năm nào?
+A. 1995
+B. 1999
+C. 2003
+D. 2010
+Câu 3: Thiết bị IoT có thể tự động thực hiện tác vụ mà không cần sự can thiệp của con người nhờ vào yếu tố nào?
+A. Cảm biến
+B. Trí tuệ nhân tạo
+C. Bộ xử lý
+D. Kết nối Wi-Fi
+Câu 4: Trong hệ thống IoT, "Things" được hiểu là gì?
+A. Các trang web
+B. Các thiết bị thông minh
+C. Bất kỳ đối tượng nào có thể kết nối Internet
+D. Các ứng dụng di động	
+Câu 5: Mục đích chính của IoT trong công nghiệp là gì?
+A. Tăng chi phí vận hành
+B. Giảm hiệu suất
+C. Giám sát và tối ưu hóa hoạt động
+D. Tăng cường tiêu thụ năng lượng
+Câu 6: Thiết bị nào sau đây không phải là một ví dụ điển hình của thiết bị IoT?
+A. Máy giặt thông minh
+B. Đồng hồ thông minh
+C. Máy in truyền thống
+D. Cảm biến nhiệt độ
+Câu 7: IoT giúp doanh nghiệp đạt được điều nào sau đây?
+A. Giảm hiệu quả sản xuất
+B. Tăng chi phí nhân công
+C. Tự động hóa quy trình
+D. Gây gián đoạn dữ liệu
+Câu 8: Khái niệm "Internet of Everything" (IoE) do công ty nào đưa ra?
+A. IBM
+B. Microsoft
+C. Cisco
+D. Google
+Câu 9: Cấu trúc IoT bao gồm bao nhiêu lớp chính (theo kiến trúc phân cấp 4 tầng)?
+A. 2
+B. 3
+C. 4
+D. 5
+Câu 10: Đâu là thách thức kỹ thuật lớn nhất đối với IoT khi số lượng thiết bị tăng lên hàng triệu?
+A. Thiết kế giao diện người dùng
+B. Tăng chi phí sản xuất
+C. Kết nối mạng và xử lý dữ liệu
+D. Thời lượng pin
+Câu 11: Thiết bị nào sau đây là ví dụ của máy tính nhúng sử dụng trong IoT?
+A. Laptop
+B. Raspberry Pi
+C. Máy chủ
+D. Màn hình LCD
+Câu 12: Chuẩn truyền thông nào sau đây có tầm phủ sóng ngắn nhất?
+A. Bluetooth
+B. Wi-Fi
+C. GSM
+D. ZigBee
+Câu 13: Giao thức nào sau đây phù hợp cho các thiết bị hạn chế tài nguyên trong IoT?
+A. HTTP
+B. MQTT
+C. FTP
+D. SMTP
+Câu 14: Dịch vụ nào sau đây KHÔNG phải là một nền tảng IoT Cloud phổ biến?
+A. AWS IoT
+B. Google Cloud IoT
+C. Microsoft Azure IoT
+D. Facebook IoT
+Câu 15: Cảm biến nhiệt độ thuộc loại cảm biến nào dưới đây?
+A. Cảm biến ánh sáng
+B. Cảm biến chuyển động
+C. Cảm biến môi trường
+D. Cảm biến vị trí
+Câu 16: Ngôn ngữ lập trình phổ biến để lập trình ESP32 là gì?
+A. Python
+B. C/C++
+C. Java
+D. HTML
+Câu 17: Thư viện nào thường được dùng để lập trình MQTT trong Arduino?
+A. WiFi.h
+B. HTTPClient.h
+C. PubSubClient
+D. MQTTnet
+Câu 18: GPIO trên ESP32 dùng để làm gì?
+A. Lưu trữ dữ liệu
+B. Giao tiếp cảm biến và actuator
+C. Kết nối internet
+D. Hiển thị dữ liệu
+Câu 19: Lệnh `pinMode(13, OUTPUT);` trong Arduino nhằm mục đích gì?
+A. Thiết lập chân 13 là đầu vào
+B. Thiết lập chân 13 là đầu ra
+C. Bật nguồn chân 13
+D. Đọc tín hiệu từ chân 13
+Câu 20: Thư viện nào dùng để giao tiếp UART trong Arduino?
+A. SPI.h
+B. Serial
+C. Wire.h
+D. GPIO.h
+Câu 21: Một trong những mối đe dọa bảo mật phổ biến nhất trong IoT là gì?
+A. Thiết bị không kết nối Internet
+B. Lỗi phần cứng
+C. Truy cập trái phép
+D. Không có cảm biến
+Câu 22: Giải pháp nào sau đây giúp bảo vệ dữ liệu khi truyền trong mạng IoT?
+A. Giảm tốc độ truyền
+B. Nén dữ liệu
+C. Mã hóa dữ liệu
+D. Tăng kích thước gói tin
+Câu 23: Vấn đề 'brownfield deployment' trong IoT liên quan đến điều gì?
+A. Kết nối WiFi yếu
+B. Cảm biến lỗi
+C. Tích hợp thiết bị mới với hạ tầng cũ
+D. Không có năng lượng
+Câu 24: Khó khăn khi triển khai IoT trên diện rộng là gì?
+A. Mạng xã hội không hỗ trợ
+B. Truyền thông yếu
+C. Quá tải kết nối và xử lý dữ liệu
+D. Không có chip xử lý
+Câu 25: Edge computing trong IoT nhằm mục đích gì?
+A. Tăng chi phí điện toán
+B. Xử lý dữ liệu tại đám mây
+C. Xử lý dữ liệu tại thiết bị biên
+D. Lưu trữ dữ liệu dài hạn
+PHẦN II – CÂU HỎI QUIZ IoT (Từ Quiz-IoT.docx)
+Câu 26: Cảm biến IoT là gì?
+A. Các thiết bị cảm biến thông minh được kết nối vào mạng Internet để thu thập thông tin và dữ liệu từ môi trường xung quanh
+B. Các thiết bị cảm biến thông thường được kết nối vào mạng Internet để thu thập dữ liệu từ môi trường
+C. Các thiết bị cảm biến thông minh được kết nối vào mạng LAN để thu thập thông tin
+D. Các thiết bị cảm biến thông thường được kết nối vào mạng LAN để thu thập thông tin
+Câu 27: Cảm biến nhiệt độ là loại cảm biến nào theo phân loại theo loại tín hiệu?
+A. Cảm biến tương tự
+B. Cảm biến số
+C. Cảm biến kỹ thuật số
+D. Cảm biến tương quan
+Câu 28: Cảm biến áp suất là loại cảm biến nào theo phân loại theo yêu cầu về nguồn cấp?
+A. Cảm biến chủ động
+B. Cảm biến bị động
+C. Cảm biến tự cấp
+D. Cảm biến hỗn hợp
+Câu 29: Cảm biến độ ẩm là loại cảm biến nào theo phân loại theo loại thiết bị đo?
+A. Cảm biến điện trở
+B. Cảm biến điện dung
+C. Cảm biến nhiệt điện
+D. Cảm biến quang điện
+Câu 30: Tính chất nào sau đây KHÔNG phải là một trong những yếu tố cần xem xét khi lựa chọn cảm biến IoT?
+A. Độ bền
+B. Độ chính xác
+C. Độ linh hoạt
+D. Độ nhạy
+Câu 31: Tính chất nào quan trọng nhất khi lựa chọn cảm biến IoT cho môi trường có nhiệt độ cao, độ ẩm cao, áp suất cao, hoặc có chất ăn mòn?
+A. Độ bền
+B. Độ chính xác
+C. Độ linh hoạt
+D. Độ tiêu thụ điện năng
+Câu 32: Cảm biến IoT có thể được kết nối với nhau qua hệ thống nào sau đây?
+A. Hệ thống không dây RF
+B. Hệ thống dây cáp quang
+C. Hệ thống dây đồng trục
+D. Hệ thống dây điện thoại
+Câu 33: Cảm biến IoT có thể được sử dụng trong các lĩnh vực nào?
+A. Sản xuất công nghiệp
+B. Quản lý môi trường
+C. Y tế
+D. Tất cả các đáp án trên
+Câu 34: Thiết bị IoT có thể truyền dữ liệu đến máy chủ qua giao thức nào sau đây?
+A. HTTP
+B. MQTT
+C. CoAP
+D. Tất cả các đáp án trên
+Câu 35: Cảm biến IoT có thể được giám sát và kiểm soát từ xa qua thiết bị nào sau đây?
+A. Máy tính
+B. Điện thoại thông minh
+C. Máy tính bảng
+D. Tất cả các đáp án trên
+Câu 36: HTTP là viết tắt của từ nào?
+A. HyperText Transfer Protocol
+B. HyperText Transmission Protocol
+C. HyperText Transport Protocol
+D. HyperText Transmitter Protocol
+Câu 37: HTTP sử dụng cổng (port) nào là chủ yếu?
+A. 80
+B. 21
+C. 25
+D. 443
+Câu 38: HTTP là giao thức có trạng thái (stateful) hay không có trạng thái (stateless)?
+A. Có trạng thái
+B. Không có trạng thái
+C. Có thể có hoặc không
+D. Không xác định được
+Câu 39: Phương thức HTTP nào dùng để truy xuất tài nguyên mà không làm thay đổi thông tin của nó?
+A. GET
+B. POST
+C. PUT
+D. DELETE
+Câu 40: Phương thức HTTP nào dùng để tạo một tài nguyên mới trong cơ sở dữ liệu?
+A. GET
+B. POST
+C. PUT
+D. DELETE
+Câu 41: Phương thức HTTP nào dùng để cập nhật toàn bộ thông tin của một tài nguyên đã có sẵn?
+A. GET
+B. POST
+C. PUT
+D. DELETE
+Câu 42: Phương thức HTTP nào dùng để cập nhật một phần thông tin của một tài nguyên?
+A. GET
+B. POST
+C. PUT
+D. PATCH
+Câu 43: Phương thức HTTP nào dùng để xóa một tài nguyên khỏi cơ sở dữ liệu?
+A. GET
+B. POST
+C. PUT
+D. DELETE
+Câu 44: REST là viết tắt của từ nào?
+A. Representational State Transfer
+B. Representational State Transmission
+C. Representational State Transport
+D. Representational State Transmitter
+Câu 45: REST là gì?
+A. Một giao thức truyền tải dữ liệu
+B. Một phong cách kiến trúc thiết kế API cho các ứng dụng web
+C. Một công nghệ xử lý dữ liệu
+D. Một ứng dụng truyền tải dữ liệu
+Câu 46: REST API có thể sử dụng bất kỳ ngôn ngữ lập trình nào để thiết kế và phát triển?
+A. Đúng
+B. Sai
+Câu 47: REST API có thể sử dụng bất kỳ phương thức HTTP nào để thực hiện các hoạt động CRUD trên các tài nguyên (không bị giới hạn)?
+A. Đúng
+B. Sai
+Câu 48: MQTT là viết tắt của từ nào?
+A. Message Queuing Telemetry Transport
+B. Message Queueing Telemetry Transmission
+C. Message Queueing Telemetry Transmitter
+D. Message Queueing Telemetry Transporter
+Câu 49: MQTT sử dụng cổng (port) nào là chủ yếu?
+A. 80
+B. 1883
+C. 443
+D. 8080
+Câu 50: MQTT là giao thức có trạng thái (stateful) hay không có trạng thái (stateless)?
+A. Có trạng thái
+B. Không có trạng thái
+C. Có thể có hoặc không
+D. Không xác định được
+Câu 51: MQTT sử dụng kiến trúc nào để truyền tải và nhận dữ liệu giữa các thiết bị?
+A. Client-server
+B. Peer-to-peer
+C. Publish-subscribe
+D. Request-response
+Câu 52: MQTT sử dụng các phương thức nào để thực hiện các hoạt động truyền tải và nhận dữ liệu?
+A. CONNECT, DISCONNECT, PUBLISH, SUBSCRIBE, UNSUBSCRIBE
+B. CONNECT, DISCONNECT, PUBLISH, RECEIVE, ACKNOWLEDGE
+C. CONNECT, DISCONNECT, SEND, RECEIVE, CONFIRM
+D. CONNECT, DISCONNECT, POST, GET, DELETE
+Câu 53: Phương thức MQTT nào dùng để gửi dữ liệu từ client đến broker hoặc ngược lại?
+A. CONNECT
+B. DISCONNECT
+C. PUBLISH
+D. SUBSCRIBE
+Câu 54: Phương thức MQTT nào dùng để hủy đăng ký nhận dữ liệu từ một hoặc nhiều chủ đề từ broker?
+A. CONNECT
+B. DISCONNECT
+C. PUBLISH
+D. UNSUBSCRIBE
+Câu 55: Mức độ bảo đảm nào của MQTT có thể gây ra trường hợp nhận dữ liệu trùng lặp?
+A. QoS 0 - at most once
+B. QoS 1 - at least once
+C. QoS 2 - exactly once
+D. Tất cả các đáp án trên
+Câu 56: Mức độ bảo đảm nào của MQTT gây ra truyền tải và nhận dữ liệu chậm nhất?
+A. QoS 0 - at most once
+B. QoS 1 - at least once
+C. QoS 2 - exactly once
+D. Tất cả các đáp án trên
+Câu 57: RabbitMQ là một ứng dụng gì?
+A. Một message broker dùng giao thức AMQP
+B. Một message queue dùng giao thức HTTP
+C. Một message sender dùng giao thức SMTP
+D. Một message receiver dùng giao thức FTP
+Câu 58: RabbitMQ được lập trình bằng ngôn ngữ nào?
+A. Python
+B. Java
+C. Erlang
+D. PHP
+Câu 59: RabbitMQ sử dụng thành phần nào để định tuyến message đến các queue phù hợp?
+A. Exchange
+B. Binding
+C. Routing key
+D. Topic
+Câu 60: RabbitMQ sử dụng loại exchange nào để gửi message đến tất cả các queue liên kết với nó (broadcast)?
+A. Direct
+B. Fanout
+C. Topic
+D. Header
+Câu 61: RabbitMQ sử dụng loại exchange nào để gửi message đến các queue có routing key khớp với topic pattern?
+A. Direct
+B. Fanout
+C. Topic
+D. Header
+Câu 62: RabbitMQ sử dụng loại exchange nào để gửi message đến các queue có routing key giống với routing key của nó (exact match)?
+A. Direct
+B. Fanout
+C. Topic
+D. Header
+Câu 63: IoT cloud platforms là gì?
+A. Là các nền tảng đám mây cung cấp dịch vụ để xây dựng và quản lý các ứng dụng IoT
+B. Là các nền tảng đám mây để xây dựng và quản lý các ứng dụng web
+C. Là các nền tảng đám mây để xây dựng và quản lý các ứng dụng di động
+D. Là các nền tảng đám mây để xây dựng ứng dụng trí tuệ nhân tạo
+Câu 64: Cloud IoT Edge có thể chạy trên các thiết bị sử dụng hệ điều hành nào sau đây?
+A. Android Things
+B. Linux OS
+C. Cả A và B
+D. Không có đáp án nào đúng
+Câu 65: IoT cloud platforms cung cấp một giao diện thống nhất để quản lý tập hợp các thiết bị IoT khác nhau - đây là sự khác biệt chính với MQTT broker độc lập. Nhận định này đúng hay sai?
+A. Đúng
+B. Sai
+Câu 66: Để nháy LED trên board ESP32, bạn cần kết nối LED với chân GPIO nào?
+A. GPIO 0
+B. GPIO 1
+C. GPIO 2
+D. GPIO 3
+Câu 67: Để đọc giá trị điện áp analog từ cảm biến LM35 kết nối với GPIO 34 của ESP32, bạn dùng hàm nào?
+A. analogRead
+B. analogWrite
+C. digitalRead
+D. digitalWrite
+Câu 68: Để giao tiếp với module LCD 16x2 sử dụng giao thức I2C, bạn cần dùng thư viện nào trong Arduino IDE?
+A. WiFi.h
+B. Wire.h
+C. SPI.h
+D. Serial.h
+Câu 69: Để giao tiếp với module RTC DS1307 sử dụng I2C, bạn cần kết nối với ESP32 qua hai chân GPIO nào?
+A. GPIO 0 và GPIO 1
+B. GPIO 16 và GPIO 17
+C. GPIO 21 và GPIO 22
+D. GPIO 25 và GPIO 26
+Câu 70: Để kết nối ESP32 với mạng WiFi "MyWiFi" mật khẩu "12345678", bạn dùng hàm nào?
+A. WiFi.begin("MyWiFi", "12345678");
+B. WiFi.connect("MyWiFi", "12345678")
+C. WiFi.setup("MyWiFi", "12345678")
+D. WiFi.init("MyWiFi", "12345678")
+Câu 71: Để thiết lập hàm callback xử lý các tin nhắn MQTT nhận được từ máy chủ, bạn dùng hàm nào của đối tượng mqtt?
+A. mqtt.setCallback(callback)
+B. mqtt.callback(callback)
+C. mqtt.onMessage(callback)
+D. mqtt.message(callback)
+Câu 72: Để duy trì kết nối với máy chủ web và xử lý các yêu cầu HTTP, bạn dùng hàm nào của đối tượng server trong Arduino IDE?
+A. server.loop()
+B. server.run()
+C. server.process()
+D. server.handleClient()
+Câu 73: Để cập nhật một đối tượng SensorData trong cơ sở dữ liệu bằng Entity Framework, bạn dùng đoạn code nào?
+A. await _context.SensorData.ToListAsync();
+B. await _context.SensorData.FindAsync(id);
+C. _context.Entry(sensorData).State = EntityState.Modified;
+D. _context.SensorData.Remove(sensorData);
+Câu 74: Để trả về kết quả tạo mới (201) khi thêm SensorData vào cơ sở dữ liệu, bạn dùng phương thức nào?
+A. return Ok();
+B. return BadRequest();
+C. return NotFound();
+D. return CreatedAtAction("GetSensorData", new { id = sensorData.Id }, sensorData);
+Câu 75: Migrations là gì trong EF Core?
+A. Là tính năng cho phép cập nhật cấu trúc cơ sở dữ liệu theo sự thay đổi của model
+B. Là tính năng cho phép cập nhật model theo sự thay đổi của cơ sở dữ liệu
+C. Là tính năng cho phép cập nhật dữ liệu trong CSDL theo sự thay đổi của model
+D. Là tính năng cho phép cập nhật dữ liệu trong model theo sự thay đổi của CSDL
+Câu 76: Để tạo ra một EF Core database context, bạn cần khai báo một lớp kế thừa từ đâu?
+A. DbContext
+B. Database
+C. DbConnection
+D. DbSet
+Câu 77: Model là gì trong kiến trúc MVC?
+A. Là lớp chứa các thuộc tính và phương thức để thao tác với dữ liệu
+B. Là lớp chứa các phương thức để xử lý các yêu cầu từ người dùng
+C. Là lớp chứa các phương thức để hiển thị dữ liệu cho người dùng
+D. Là lớp chứa các thuộc tính và phương thức để kết nối với cơ sở dữ liệu
+Câu 78: Để trả về kết quả không có nội dung (204) khi thực hiện một action HTTP PUT, bạn dùng phương thức nào?
+A. Ok()
+B. Created()
+C. NoContent()
+D. BadRequest()
+PHẦN III – 50 CÂU HỎI BỔ SUNG (Từ IOT & Applications + Đề cương ôn tập)
+Câu 79: Theo tài liệu, thành phần nào trong IoT có nhiệm vụ xác định nguồn gốc của dữ liệu?
+A. Sensors
+B. Identifiers
+C. Software
+D. Internet connectivity
+Câu 80: Trong IoT, "Things" kết nối trực tiếp với "Things" thuộc mô hình kiến trúc nào?
+A. Kiến trúc đơn giản
+B. Kiến trúc phân cấp
+C. Kiến trúc Fog
+D. Kiến trúc tương lai
+Câu 81: Tầng nào trong kiến trúc ITU-T chứa các Gateway?
+A. Application layer
+B. Network layer
+C. Service support layer
+D. Device layer
+Câu 82: Khả năng chuyển đổi từ dữ liệu thu thập thành các tính năng mới thuộc trụ cột nào trong 4C của IoT?
+A. Connections
+B. Collection
+C. Computation
+D. Creation
+Câu 83: Khả năng tạo ra các mô hình kinh doanh và giải pháp mới độc đáo tương ứng với trụ cột nào trong 4C?
+A. Connections
+B. Collection
+C. Computation
+D. Creation
+Câu 84: Việc xử lý dữ liệu ngay trên các thiết bị IoT tại mạng cục bộ thay vì gửi hết lên Cloud gọi là gì?
+A. Cloud computing
+B. Edge computing
+C. Data Analytic
+D. Bottlenecks
+Câu 85: Cách mạng Công nghiệp lần thứ mấy được mô tả là "bình minh của thời đại thông tin"?
+A. Lần 1
+B. Lần 2
+C. Lần 3
+D. Lần 4
+Câu 86: Đặc điểm cốt lõi của Cách mạng Công nghiệp lần 4 (theo Klaus Schwab) là gì?
+A. Sản xuất hàng loạt bằng điện năng
+B. Tự động hóa bằng máy tính
+C. Cơ giới hóa bằng hơi nước
+D. Sự dung hợp không gian vật lý, kỹ thuật số và sinh học
+Câu 87: Kiến trúc phân cấp (Hierarchical) trong IoT có đặc điểm gì?
+A. Thiết bị kết nối trực tiếp Cloud
+B. Thiết bị kết nối qua tầng trung gian như Fog/Edge/Gateway
+C. Thiết bị kết nối trực tiếp thiết bị khác
+D. Không sử dụng Internet
+Câu 88: Theo ITU-T, khả năng bảo mật (Security Capabilities) trong kiến trúc IoT được đặt ở đâu?
+A. Nằm gọn trong Device layer
+B. Nằm gọn trong Network layer
+C. Là một khối chức năng xuyên suốt các tầng
+D. Không có trong kiến trúc ITU-T
+Câu 89: Vấn đề tắc nghẽn mạng (bottlenecks) ở server thường xảy ra khi nào?
+A. Thiết bị mất nguồn
+B. Số lượng thiết bị lên tới hàng triệu/tỷ mà không thiết kế thông lượng thích hợp
+C. Khi sử dụng IPv6
+D. Khi dùng kiến trúc phân cấp
+Câu 90: Hệ thống Smart Home, Smart Transport nằm ở tầng nào trong kiến trúc phân tầng IoT?
+A. Device layer
+B. Network layer
+C. Middle-ware layer
+D. Application layer
+Câu 91: Nền tảng IoT Cloud nào sau đây KHÔNG được liệt kê trong tài liệu IoT & Applications?
+A. AWS IoT
+B. Google Cloud IoT
+C. Azure IoT
+D. Alibaba Cloud IoT
+Câu 92: Giá trị của dữ liệu trong hệ thống IoT sẽ gia tăng khi nào?
+A. Khi dung lượng dữ liệu đạt mức Big Data
+B. Khi khả năng khai thác thông minh từ dữ liệu gia tăng (actionable intelligence)
+C. Khi thiết bị rẻ hơn
+D. Khi mạng 5G phủ sóng
+Câu 93: Trong tài liệu IOT & Applications, tầng nào chứa các thành phần như API, Web services, Datacenter, Cloud?
+A. Application Layer
+B. Middle-ware Layer
+C. Network Layer
+D. Sensing Layer
+Câu 94: Thiết bị IoT giao tiếp với 2 loại dữ liệu chính là gì?
+A. Telemetry và State
+B. Voice và Video
+C. HTTP và MQTT
+D. Analog và Digital
+Câu 95: Lệnh "Tắt/bật đèn" hoặc "Quay 360 độ" thuộc loại thông tin nào trong IoT?
+A. Telemetry
+B. State information
+C. Commands
+D. Metadata
+Câu 96: Các thông tin như "Ngày sản xuất", "Phiên bản Firmware", "Số Serial" của thiết bị được xếp vào nhóm thông tin nào?
+A. Device Commands
+B. Telemetry
+C. Device Metadata
+D. State
+Câu 97: Khi lập trình Java gửi dữ liệu lên ThingSpeak qua HTTP GET, thông tin các biến được đặt ở đâu?
+A. Trong Body của Request
+B. Đóng gói trực tiếp trên URL (URL-encoded)
+C. Trong HTTP Headers
+D. Trong mã hóa MQTT
+Câu 98: Công cụ phần mềm nào thường được sử dụng để kiểm thử các HTTP/REST API request?
+A. Arduino IDE
+B. Postman
+C. Eclipse
+D. ThingsBoard
+Câu 99: Giao thức nào được đánh giá là sử dụng băng thông thấp, độ tin cậy cao và hoạt động tốt trong điều kiện đường truyền không ổn định?
+A. HTTP
+B. XMPP
+C. MQTT
+D. TCP thô
+Câu 100: Mã phản hồi HTTP 502 có ý nghĩa là gì?
+A. Not Found
+B. Bad Gateway
+C. Service Unavailable
+D. Internal Server Error
+Câu 101: Mã lỗi HTTP 403 mang ý nghĩa gì?
+A. Unauthorized
+B. Forbidden
+C. Not Found
+D. Bad Gateway
+Câu 102: Nếu thiết kế hệ thống IoT có số lượng cực lớn bản tin nhỏ cần trao đổi liên tục theo thời gian thực và mạng chập chờn, giao thức nào ưu việt hơn?
+A. HTTP
+B. MQTT
+C. FTP
+D. SMTP
+Câu 103: Trong kiến trúc IoT Cloud Platform, việc xử lý tính toán ngay tại các node mạng (thiết bị biên) được gọi là gì?
+A. Cloud computing
+B. Fog / Edge computing
+C. Data ingest
+D. Routing
+Câu 104: Mức QoS nào trong MQTT chỉ gửi dữ liệu 1 lần mà không cần đầu nhận xác nhận (fire and forget)?
+A. QoS 0
+B. QoS 1
+C. QoS 2
+D. QoS 3
+Câu 105: Để đảm bảo tin nhắn MQTT đến đích đúng 1 lần duy nhất (trải qua 4 bước bắt tay), cần dùng mức QoS nào?
+A. QoS 0
+B. QoS 1
+C. QoS 2
+D. QoS 3
+Câu 106: Việc một phòng khách sạn sử dụng 1 thiết bị duy nhất để gửi dữ liệu của 3 cảm biến mang lại lợi ích gì?
+A. Tốn nhiều chi phí hơn
+B. Có thể tính toán nhiệt độ trung bình ngay trên thiết bị trước khi gửi
+C. Bắt buộc dùng 3 IP khác nhau
+D. Mất nhiều băng thông hơn
+Câu 107: Dòng vi điều khiển ESP32 và ESP8266 thuộc phân khúc phần cứng nào trong IoT?
+A. 8-bit hiệu năng thấp
+B. 32-bit hiệu năng trung bình có WiFi/Bluetooth
+C. 64-bit chạy Linux
+D. Server xử lý đám mây
+Câu 108: Hệ điều hành thời gian thực nào thường được sử dụng cho ESP32 để chạy multi-tasks?
+A. Windows 10
+B. Ubuntu
+C. FreeRTOS
+D. Android
+Câu 109: Trong Arduino IDE, hàm nào được thực thi đúng một lần khi khởi động ESP32?
+A. loop()
+B. setup()
+C. callback()
+D. main()
+Câu 110: Hàm WiFi.status() trong thư viện WiFi của ESP32 trả về giá trị gì khi đã kết nối thành công?
+A. WL_DISCONNECTED
+B. WL_CONNECTED
+C. 200 OK
+D. true
+Câu 111: Trong thư viện PubSubClient, hàm nào được tự động gọi khi ESP32 nhận được một tin nhắn từ Topic đã đăng ký?
+A. connect()
+B. loop()
+C. publish()
+D. callback()
+Câu 112: Để ESP32 kết nối đến ThingsBoard qua MQTT, Client Username bắt buộc phải là gì?
+A. Tên thiết bị (Device Name)
+B. Mật khẩu WiFi
+C. $ACCESS_TOKEN của thiết bị
+D. ID của server
+Câu 113: Topic chuẩn của ThingsBoard để một thiết bị đẩy dữ liệu telemetry qua MQTT là gì?
+A. /provision/request
+B. /telemetry/data
+C. v1/devices/me/telemetry
+D. /sensor/update
+Câu 114: Khi thiết bị IoT muốn xin cấp phép (Provisioning) trên ThingsBoard, nó phải đẩy bản tin JSON vào Topic nào?
+A. v1/devices/me/telemetry
+B. /provision/request
+C. /provision/response
+D. /auth/login
+Câu 115: Trong mô hình Web API sử dụng ASP.NET Core, công nghệ nào được sử dụng để tương tác với cơ sở dữ liệu (ORM)?
+A. Entity Framework
+B. ExpressJS
+C. MongoDB
+D. ReactJS
+Câu 116: MEAN stack là bộ công nghệ làm Web API dựa trên Javascript. Chữ "M" trong MEAN viết tắt của công nghệ nào?
+A. MySQL
+B. MariaDB
+C. MongoDB
+D. Microsoft SQL Server
+Câu 117: Khi xây dựng REST API, Attribute [HttpPut("{id}")] trong .NET Core được dùng cho mục đích gì?
+A. Lấy dữ liệu
+B. Tạo mới bản ghi
+C. Cập nhật bản ghi theo ID
+D. Xóa bản ghi
+Câu 118: Trong bài toán Smart Garden (Nông nghiệp thông minh), cảm biến nào được dùng để đo độ ẩm đất và không khí?
+A. PIR Motion
+B. DHT22
+C. Camera
+D. RFID
+Câu 119: Thuật ngữ "Data Ingest" trong kiến trúc Cloud Platform có nghĩa là gì?
+A. Hiển thị biểu đồ dữ liệu
+B. Phân tích Machine Learning
+C. Tiếp nhận dữ liệu từ thiết bị gửi lên Cloud
+D. Xóa dữ liệu cũ
+Câu 120: Raspberry Pi là vi mạch máy tính nhúng, nó có thể chạy hệ điều hành nào?
+A. Không chạy được hệ điều hành
+B. FreeRTOS
+C. Raspbian / Ubuntu
+D. iOS thuần
+Câu 121: Khi xử lý Multi-tasking với FreeRTOS trên CPU lõi đơn, điều gì xảy ra?
+A. Các Task chạy song song thực sự cùng một micro-giây
+B. CPU chia nhỏ thời gian (time slice) và luân phiên xử lý các Task để tạo cảm giác song song
+C. Hệ thống bị treo (crash)
+D. Chỉ chạy được duy nhất 1 Task
+Câu 122: Nguy cơ tấn công từ chối dịch vụ (DDoS) làm hệ thống thiết bị IoT bị tê liệt thuộc loại nguy cơ nào?
+A. Capture
+B. Manipulate
+C. Disrupt
+D. Authentication
+Câu 123: Hacker chặn bắt bản tin MQTT để đọc trộm cấu hình điều khiển nhà thông minh. Đây là hành vi vi phạm mục tiêu bảo mật nào?
+A. Availability
+B. Confidentiality
+C. Integrity
+D. Authenticity
+Câu 124: Kẻ tấn công sử dụng Fake Control Server để lừa ô tô thông minh kết nối vào. Vấn đề này thuộc dạng tấn công nào?
+A. Sniff Data
+B. Inject bad firmware
+C. Fake Control Server
+D. Physical attack
+Câu 125: Trong OWASP IoT, mã I4 "Lack of Transport Encryption" cảnh báo vấn đề gì?
+A. Thiếu mã hóa dữ liệu trên đường truyền (không dùng SSL/TLS)
+B. Giao diện web bị XSS
+C. Mật khẩu mặc định yếu
+D. Quên khóa cổng vật lý USB
+Câu 126: Thiết bị camera an ninh sử dụng mật khẩu mặc định (admin/admin). Lỗi này liên quan nhất đến danh mục nào của OWASP?
+A. I10 (Poor Physical Security)
+B. I2 (Insufficient Authentication/Authorization)
+C. I5 (Privacy Concerns)
+D. I9 (Insecure Firmware)
+Câu 127: Lỗ hổng I1 (Insecure Web Interface) bao gồm những hình thức tấn công nào vào giao diện quản trị thiết bị?
+A. Nghe lén băng tần vật lý RF
+B. XSS, CSRF, SQLi
+C. Mất điện đột ngột
+D. Đánh cắp ổ cứng
+Câu 128: Lỗ hổng I3 "Insecure Network Services" mô tả điểm yếu nào?
+A. Cloud API không có token
+B. Ứng dụng điện thoại bị dịch ngược
+C. Các cổng mạng (Ports) không cần thiết mở toang ra Internet (ví dụ qua UPnP)
+D. Thiếu tường lửa vật lý
+Câu 129: Mục tiêu Authenticity (Tính xác thực) trong CIA+A nhằm đảm bảo điều gì?
+A. Server luôn bật 24/7
+B. Tin nhắn không bị sửa đổi
+C. Xác thực chắc chắn dữ liệu đến từ đúng thiết bị hợp lệ được cấp phép
+D. Dữ liệu được nén dung lượng
+Câu 130: Việc sử dụng HTTP thuần (thay vì HTTPS) để gửi Access Token mắc phải lỗi OWASP nào?
+A. I1 (Web)
+B. I4 (Lack of Transport Encryption)
+C. I8 (Config)
+D. I10 (Physical)
+Câu 131: Một kẻ trộm cạy vỏ nhựa của thiết bị IoT và cắm cáp vào cổng UART/USB để lấy trộm code. Lỗi này thuộc nhóm OWASP nào?
+A. I10 - Poor Physical Security
+B. I6 - Insecure Cloud
+C. I7 - Insecure Mobile
+D. I4 - Lack of Encryption
+Câu 132: Đảm bảo "Availability" có nghĩa là gì trong thiết kế bảo mật IoT?
+A. Dữ liệu luôn được mã hóa AES
+B. Việc truyền thông giữa thiết bị và server luôn sẵn sàng và không bị từ chối dịch vụ
+C. Giấu địa chỉ IP thực
+D. Xác thực 2 bước bằng SMS
+Câu 133: Các nguy cơ liên quan đến việc giả mạo định danh, sửa đổi dữ liệu cảm biến nhằm làm hệ thống báo cháy báo sai thuộc loại nào?
+A. Manipulate
+B. Capture
+C. Disrupt
+D. Firewall
+Câu 134: Lỗ hổng I7 (Insecure Mobile Interface) tập trung vào các điểm yếu trên thành phần nào của hệ thống IoT?
+A. Mạch ESP32
+B. Trình duyệt web của Server
+C. Giao diện ứng dụng điều khiển cài trên điện thoại thông minh
+D. Anten phát sóng
+Câu 135: Tấn công "Sniff Data on private network" có thể ngăn chặn hiệu quả nhất bằng nguyên tắc nào?
+A. Availability
+B. Confidentiality (thông qua mã hóa dữ liệu)
+C. Physical Security
+D. Cloud Config
+Câu 136: Việc thiết bị IoT KHÔNG có cơ chế khóa tài khoản (Account Lockout) khi bị dò mật khẩu sai nhiều lần là ví dụ điển hình của lỗ hổng nào?
+A. I10 (Physical)
+B. I9 (Firmware)
+C. I1 (Insecure Web Interface) hoặc I2 (Insufficient Authentication)
+D. I5 (Privacy)
+Câu 137: Một trong những khó khăn lớn nhất gây mất an toàn hệ thống IoT truyền thống khi chuyển sang chạy trên Internet là gì?
+A. Khó cập nhật phần mềm/firmware từ xa (OTA)
+B. Cáp mạng LAN hay bị đứt
+C. Thiếu màn hình LCD
+D. Không hỗ trợ nguồn pin
+Câu 138: Giải pháp tốt nhất để chống lại lỗi I9 (Insecure Firmware) trong OWASP IoT là gì?
+A. Dùng mật khẩu dài 20 ký tự
+B. Ký điện tử bản cập nhật (Sign updates) và xác minh trước khi cài đặt
+C. Khóa cổng USB
+D. Dùng mạng dây thay vì WiFi
+Câu 139: Trong bài tập lập trình ESP32 kết nối WiFi, hàm nào được gọi để bắt đầu kết nối WiFi với ssid và password?
+A. WiFi.begin(ssid, password)
+B. WiFi.connect(ssid, password)
+C. WiFi.start(ssid, password)
+D. WiFi.init(ssid, password)
+Câu 140: Trong code kết nối WiFi ESP32, điều kiện vòng lặp while chờ kết nối thành công kiểm tra điều gì?
+A. WiFi.available() != true
+B. WiFi.status() != WL_CONNECTED
+C. WiFi.connect() != 200
+D. WiFi.ping() != 0
+Câu 141: Trong hàm callback MQTT (Java), phương thức nào được gọi khi tin nhắn mới đến từ Topic đã subscribe?
+A. connectionLost()
+B. messageArrived()
+C. deliveryComplete()
+D. onMessage()
+Câu 142: Để lấy nội dung payload từ đối tượng MqttMessage trong Java callback, bạn dùng phương thức nào?
+A. getMessage()
+B. getContent()
+C. getPayload()
+D. getData()
+Câu 143: Trong code gửi HTTP GET từ ESP32, sau khi gọi http.begin(url), bạn gọi hàm nào để thực sự gửi request và lấy mã HTTP response code?
+A. http.send()
+B. http.request()
+C. http.GET()
+D. http.execute()
+Câu 144: Sau khi nhận phản hồi HTTP từ server trên ESP32, bạn dùng hàm nào để lấy nội dung body phản hồi dạng String?
+A. http.getBody()
+B. http.getString()
+C. http.getContent()
+D. http.readBody()
+Câu 145: Sau khi hoàn tất giao tiếp HTTP trên ESP32, bạn cần gọi hàm nào để đóng kết nối và giải phóng tài nguyên?
+A. http.close()
+B. http.disconnect()
+C. http.end()
+D. http.terminate()
+Câu 146: Trong Arduino IDE, hàm nào được gọi lặp đi lặp lại liên tục trong suốt quá trình ESP32 hoạt động?
+A. setup()
+B. loop()
+C. main()
+D. run()
+Câu 147: Để tạo Task mới trong FreeRTOS trên ESP32, bạn dùng hàm nào?
+A. xTaskCreate()
+B. xTaskStart()
+C. xTaskNew()
+D. xTaskRun()
+Câu 148: Trong FreeRTOS, thay vì dùng delay() thông thường, hàm nào nên được dùng để trì hoãn một Task mà không block toàn bộ hệ thống?
+A. delay()
+B. sleep()
+C. vTaskDelay()
+D. xTaskWait()
+
+================ ĐÁP ÁN ================
+
+Câu   1: C          Câu   2: B          Câu   3: B          Câu   4: C          Câu   5: C
+Câu   6: C          Câu   7: C          Câu   8: C          Câu   9: C          Câu  10: C
+Câu  11: B          Câu  12: A          Câu  13: B          Câu  14: D          Câu  15: C
+Câu  16: B          Câu  17: C          Câu  18: B          Câu  19: B          Câu  20: B
+Câu  21: C          Câu  22: C          Câu  23: C          Câu  24: C          Câu  25: C
+Câu  26: A          Câu  27: A hoặc B          Câu  28: A          Câu  29: B          Câu  30: D
+Câu  31: A          Câu  32: A          Câu  33: D          Câu  34: D          Câu  35: D
+Câu  36: A          Câu  37: A          Câu  38: B          Câu  39: A          Câu  40: B
+Câu  41: C          Câu  42: D          Câu  43: D          Câu  44: A          Câu  45: B
+Câu  46: A          Câu  47: B          Câu  48: A          Câu  49: B          Câu  50: A
+Câu  51: C          Câu  52: A          Câu  53: C          Câu  54: D          Câu  55: B
+Câu  56: C          Câu  57: A          Câu  58: C          Câu  59: A          Câu  60: B
+Câu  61: C          Câu  62: A          Câu  63: A          Câu  64: C          Câu  65: A
+Câu  66: C          Câu  67: A          Câu  68: B          Câu  69: C          Câu  70: A
+Câu  71: A          Câu  72: D          Câu  73: C          Câu  74: D          Câu  75: A
+Câu  76: A          Câu  77: A          Câu  78: C          Câu  79: B          Câu  80: D
+Câu  81: D          Câu  82: C          Câu  83: D          Câu  84: B          Câu  85: C
+Câu  86: D          Câu  87: B          Câu  88: C          Câu  89: B          Câu  90: D
+Câu  91: D          Câu  92: B          Câu  93: B          Câu  94: A          Câu  95: C
+Câu  96: C          Câu  97: B          Câu  98: B          Câu  99: C          Câu 100: B
+Câu 101: B          Câu 102: B          Câu 103: B          Câu 104: A          Câu 105: C
+Câu 106: B          Câu 107: B          Câu 108: C          Câu 109: B          Câu 110: B
+Câu 111: D          Câu 112: C          Câu 113: C          Câu 114: B          Câu 115: A
+Câu 116: C          Câu 117: C          Câu 118: B          Câu 119: C          Câu 120: C
+Câu 121: B          Câu 122: C          Câu 123: B          Câu 124: C          Câu 125: A
+Câu 126: B          Câu 127: B          Câu 128: C          Câu 129: C          Câu 130: B
+Câu 131: A          Câu 132: B          Câu 133: A          Câu 134: C          Câu 135: B
+Câu 136: C          Câu 137: A          Câu 138: B          Câu 139: A          Câu 140: B
+Câu 141: B          Câu 142: C          Câu 143: C          Câu 144: B          Câu 145: C
+Câu 146: B          Câu 147: A          Câu 148: C
